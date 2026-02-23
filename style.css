@@ -1,0 +1,80 @@
+@font-face{
+    font-family: 'Digital';
+    src: url(fonts/DIGITALDREAM.TTF);
+}
+
+
+body{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #FFCCD5;
+}
+
+.calc{
+    border: none;
+    height: 560px;
+    width: 400px;
+    border-radius: 20px;
+    margin: auto; 
+    background-color: #590D22;
+    box-shadow: 1px 1px 10px black;
+}
+
+.numpad{
+    border: none;
+    box-shadow: 1px 1px 20px black;
+    height: 100px;
+    width: 341px;
+    border-radius: 10px;
+    margin: 20px 30px;
+    background-color: #FFF0F3;
+    box-sizing: border-box;
+
+    text-align: right;
+    font-size: 50px;
+    color: grey;
+    font-family: 'Digital';
+    padding-right: 10px
+}
+
+.num-container{
+    border: none;
+    border-radius: 10px;
+    margin: 10px 30px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-auto-rows: 60px;
+    gap: 15px;
+    justify-items: center; 
+    background-color: #FFF0F3;
+    box-shadow: 1px 1px 10px black;
+}
+
+.number, .operator{
+    border: none ;
+    border-radius: 10px;
+    height: 100%;
+    width:100%;
+    box-shadow: -1px -1px 5px black;
+    font-size: 20px;
+}
+
+.number{
+    background:linear-gradient(180deg, #FF4D6D , #C9184A);
+}
+.operator{
+    background:linear-gradient(180deg, #800F2F , #C9184A, #800F2F);
+    color: white;
+}
+
+#equal{
+    background:linear-gradient(180deg, #800F2F , #C9184A, #800F2F);
+    grid-column: 1 / -1;
+    width: 100%;
+    height: 60px;
+}
+
